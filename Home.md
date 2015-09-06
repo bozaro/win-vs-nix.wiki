@@ -2,5 +2,5 @@
 
 |         | Ubuntu 15.04 | Windows 7 |
 | ------- | ------------:| ---------:|
-| minimal | 3.215 ms     | 12.314 ms |
-| empty   | 4.804 ms     | 18.538 ms |
+| minimal | 0.967 ms     | 12.314 ms |
+| empty   | 2.645 ms     | 18.538 ms |
